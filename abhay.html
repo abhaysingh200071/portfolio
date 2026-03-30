@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FIRSTMIND.SPACE | Precision Automation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;500;700;800&amp;family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed-variant": "#474747",
+                        "surface-dim": "#dadada",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#656464",
+                        "surface-tint": "#5e5e5e",
+                        "on-primary-fixed": "#1b1b1b",
+                        "tertiary-container": "#1b1c1c",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-container-low": "#f3f3f3",
+                        "on-primary-fixed-variant": "#474747",
+                        "outline": "#7e7576",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "outline-variant": "#cfc4c5",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#e4e2e1",
+                        "surface-container": "#eeeeee",
+                        "on-surface-variant": "#4c4546",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e3e2e2",
+                        "primary": "#000000",
+                        "secondary-fixed": "#e4e2e1",
+                        "secondary": "#5f5e5e",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "primary-container": "#1b1b1b",
+                        "surface": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "inverse-surface": "#2f3131",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#000000",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "background": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#848484",
+                        "on-tertiary-container": "#848484"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-kerning-tight { letter-spacing: -0.04em; }
+        .glass-header { backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="font-body selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-[#f9f9f9]/80 dark:bg-black/80 backdrop-blur-md no-border bg-surface-container-low/10">
+<div class="flex justify-between items-center px-8 py-6 max-w-[1440px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-black dark:text-white">FIRSTMIND.SPACE</div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Plus_Jakarta_Sans'] uppercase tracking-[0.05em] text-[0.75rem] font-medium text-black dark:text-white border-b border-black dark:border-white pb-1 active:scale-95 transition-transform" href="#">Home</a>
+<a class="font-['Plus_Jakarta_Sans'] uppercase tracking-[0.05em] text-[0.75rem] font-medium text-[#5f5e5e] dark:text-neutral-400 hover:text-black dark:hover:text-white transition-all duration-300 active:scale-95 transition-transform" href="#">Services</a>
+<a class="font-['Plus_Jakarta_Sans'] uppercase tracking-[0.05em] text-[0.75rem] font-medium text-[#5f5e5e] dark:text-neutral-400 hover:text-black dark:hover:text-white transition-all duration-300 active:scale-95 transition-transform" href="#">Case Studies</a>
+</div>
+<button class="px-6 py-3 bg-primary text-on-primary rounded-full font-label text-[0.75rem] uppercase tracking-widest font-bold hover:bg-primary-container transition-all active:scale-95">
+                Let's Talk
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-8 max-w-[1440px] mx-auto min-h-[819px] flex flex-col justify-center">
+<div class="max-w-5xl">
+<span class="inline-block px-4 py-1 rounded-full bg-surface-container-highest text-secondary text-[0.7rem] uppercase tracking-[0.1em] font-bold mb-8">
+                    Enterprise AI Systems
+                </span>
+<h1 class="font-headline text-[clamp(3.5rem,10vw,7.5rem)] font-extrabold leading-[0.9] text-kerning-tight text-primary mb-12">
+                    Precision Automation for High-Growth Enterprises.
+                </h1>
+<div class="flex flex-col md:flex-row md:items-center gap-8">
+<button class="w-fit px-10 py-5 bg-primary text-on-primary rounded-full font-headline text-lg font-bold flex items-center gap-3 hover:gap-5 transition-all active:scale-95">
+                        Start Your Evolution
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<p class="max-w-xs text-secondary text-sm leading-relaxed">
+                        We build AI-native infrastructure that eliminates operational friction and scales with architectural integrity.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Impact Stats -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8">
+<div class="space-y-4">
+<p class="text-6xl font-headline font-black text-primary">$42M+</p>
+<p class="text-secondary uppercase tracking-widest text-[0.7rem] font-bold">Capital Efficiency Generated</p>
+<div class="h-[1px] w-12 bg-outline-variant"></div>
+</div>
+<div class="space-y-4">
+<p class="text-6xl font-headline font-black text-primary">850k+</p>
+<p class="text-secondary uppercase tracking-widest text-[0.7rem] font-bold">Work Hours Reclaimed</p>
+<div class="h-[1px] w-12 bg-outline-variant"></div>
+</div>
+<div class="space-y-4">
+<p class="text-6xl font-headline font-black text-primary">12ms</p>
+<p class="text-secondary uppercase tracking-widest text-[0.7rem] font-bold">Average Data Processing Latency</p>
+<div class="h-[1px] w-12 bg-outline-variant"></div>
+</div>
+</div>
+</section>
+<!-- The Expertise -->
+<section class="py-40 px-8 max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-5">
+<h2 class="font-headline text-4xl font-extrabold leading-tight text-primary">
+                    AI-Native since 2020. Architectural depth for the modern stack.
+                </h2>
+</div>
+<div class="md:col-start-7 md:col-span-6 space-y-12">
+<p class="text-xl text-on-surface leading-relaxed font-light">
+                    While others pivot to AI, we were built on it. MONOLITH AI operates at the intersection of rigorous engineering and generative intelligence. We don't just "implement" tools—we architect custom ecosystems that serve as the central nervous system for your revenue operations.
+                </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h4 class="font-bold text-primary mb-2">Deep Integration</h4>
+<p class="text-sm text-secondary">Custom LLM orchestration that talks to your entire legacy stack without friction.</p>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-2">Sovereign Data</h4>
+<p class="text-sm text-secondary">Proprietary infrastructure ensuring your intelligence remains private and secure.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Work/Case Studies (Bento Grid) -->
+<section class="px-8 max-w-[1440px] mx-auto pb-40">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Feature -->
+<div class="md:col-span-8 group relative aspect-[16/9] overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Abstract 3D render of architectural geometric shapes in monochrome white and grey with sharp shadows and high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQOela4g-WXs_rFEJVRo84trjlrIhxgK_07BJUgr1Y1BePViVFMacfz45lQJjRPj7Rf6Py-DkhSMEcB_7mXdiZGszj8VrDmIqJJNHPxo7H4_6X8mSLFr-1woMl8Xru7MaFMw-V8rtACVqawPqq6XcmzXR5giD8BgjS7xg35DIf7WA3OPXV6IXs7tsXMyGUoY8tEK6JjAgs5QcBVto8PNXuEeudcGykRAtSOt5gWGsGv9kNi-2BhOgAXu2IK1NBghCr_BYVRSBoJmvu"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-12">
+<span class="text-white/70 uppercase tracking-widest text-[0.6rem] font-bold mb-2">FinTech Evolution</span>
+<h3 class="text-white font-headline text-3xl font-bold">RevOps Engine for Tier-1 Banks</h3>
+</div>
+</div>
+<!-- Vertical Feature -->
+<div class="md:col-span-4 group relative aspect-square md:aspect-auto overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist macro shot of structured metal mesh pattern with cold blueish grey tones and professional studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWUnFqFoaNmPXS8cy9DD-I9cYq5S5yPA666TDQ9oYBCjTwpWxahIlDYGFAWSzXWzAhG_dr6-MnHLUgrBrVi4rYIXgQfnIl69YtiZgbQzWcihwXCnVkASqH4f7dChq8a0M_gwqqSCF8BKy_B9rZZ2MQU_qDS2o1-heZ4zEt617q8BsvP0ko_gDpB1Mnm6JgqxrLXqsIPqLQIV0VlvZwRJPBPtJl3e0VpNaAvUh7ILVY8DJxhwW0voCRvlN49i9hKPL7tN_hcfMJzVoL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
+<span class="text-white/70 uppercase tracking-widest text-[0.6rem] font-bold mb-2">E-Commerce</span>
+<h3 class="text-white font-headline text-2xl font-bold">Predictive Inventory Intelligence</h3>
+</div>
+</div>
+<!-- Small Features -->
+<div class="md:col-span-4 group relative aspect-square overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Abstract high-tech circuit board lines glowing faintly in a dark, minimalist digital space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsAygoBMk67Vg6N7-wLGGTkbTkb_8kTVNPKxQgM7wh02zYW5mbmSGWgAIpiBf86nx5MJNXD1GDbnrAL_TKS64fogo47IzhqKWvdhFifiOWkj234Ps4t4wuggvK936fXkfWaNa29NSZBW9xNIF0n-6pO45JfBkpw62PIAg2MPVIzHbi_cr9kbPo_hYqGFCU3mI35n58xf7eSHOSMxkOFAqDPJMq5kWskWSXwpERV0DpekFxzd4efCtowfCuI8nTXyjV2CTc00VW14nT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8">
+<span class="text-white/70 uppercase tracking-widest text-[0.6rem] font-bold mb-2">SaaS</span>
+<h3 class="text-white font-headline text-2xl font-bold">Auto-Pilot Lead Acquisition</h3>
+</div>
+</div>
+<div class="md:col-span-8 group relative aspect-[21/9] overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="Elegant abstract flowing fabric texture in stark white and deep shadow creating cinematic high-fashion mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKbOTCVb5Io1QRjtZShHK1C1KDp-awSlYfl7ulqqYa4Ux8icO7rHfaW4GYK-KBDQ1zONVGx7mAuFtS1FWbCmwJYFz-nHrndC4dQiv_Z68s8P7PcDH0Wo31a-y-Xka4VxUIHCalz9FHIM6Y9qdFnzHteqUW8zCtIyHGP_GP1lfpfVjtCLjYIEqPS_a89qnffX86tFs-KYwij9gl92mAWCIs9oNpNcYx5wKNbtMreGwk_aR1Zo2wEh5tYyW21TFYX_dYw9i4HfWMomTv"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-12">
+<span class="text-white/70 uppercase tracking-widest text-[0.6rem] font-bold mb-2">Infrastructure</span>
+<h3 class="text-white font-headline text-3xl font-bold">Global Data Orchestration</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-primary py-40 px-8 text-on-primary">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-24">
+<span class="text-on-primary/50 uppercase tracking-[0.2em] text-[0.7rem] font-bold block mb-4">Core Competencies</span>
+<h2 class="font-headline text-5xl font-bold max-w-2xl leading-tight">Modular Solutions for Complex Problems.</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-px bg-on-primary/10">
+<div class="py-16 pr-12 bg-primary">
+<span class="material-symbols-outlined text-4xl mb-8">hub</span>
+<h3 class="font-headline text-2xl font-bold mb-6">AI Infrastructure</h3>
+<p class="text-on-primary/60 leading-relaxed">Designing the skeletal structure of your AI stack. We build secure, scalable environments for model deployment and data flow.</p>
+<ul class="mt-8 space-y-3 text-sm">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> Custom Vector Databases</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> LLM Orchestration</li>
+</ul>
+</div>
+<div class="py-16 px-12 bg-primary">
+<span class="material-symbols-outlined text-4xl mb-8">payments</span>
+<h3 class="font-headline text-2xl font-bold mb-6">RevOps Automation</h3>
+<p class="text-on-primary/60 leading-relaxed">Maximizing revenue through algorithmic precision. From dynamic pricing to automated lead qualification and nurturing.</p>
+<ul class="mt-8 space-y-3 text-sm">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> Lead Scoring Models</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> CRM Synchronization</li>
+</ul>
+</div>
+<div class="py-16 pl-12 bg-primary">
+<span class="material-symbols-outlined text-4xl mb-8">bolt</span>
+<h3 class="font-headline text-2xl font-bold mb-6">Growth Engines</h3>
+<p class="text-on-primary/60 leading-relaxed">Automating the top of the funnel. Scale your outreach and content production without adding a single headcount.</p>
+<ul class="mt-8 space-y-3 text-sm">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> AI Content Pipelines</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span> Multi-Channel Outreach</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- The Process -->
+<section class="py-40 px-8 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-4 sticky top-40">
+<h2 class="font-headline text-4xl font-extrabold mb-6">The Road to Scale.</h2>
+<p class="text-secondary">A transparent, four-phase delivery model designed for speed and technical excellence.</p>
+</div>
+<div class="md:col-start-6 md:col-span-7 space-y-32">
+<div class="flex gap-8 items-start">
+<span class="text-4xl font-headline font-black text-outline-variant">01</span>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-4">Discovery &amp; Audit</h3>
+<p class="text-on-surface leading-relaxed font-light">We map your current data flows, identify bottlenecks, and define the automation ROI targets. No fluff, just a technical blueprint for the build.</p>
+</div>
+</div>
+<div class="flex gap-8 items-start">
+<span class="text-4xl font-headline font-black text-outline-variant">02</span>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-4">Architecture Design</h3>
+<p class="text-on-surface leading-relaxed font-light">Our engineers design the custom stack—selecting the right LLMs, vector stores, and integration points for your specific needs.</p>
+</div>
+</div>
+<div class="flex gap-8 items-start">
+<span class="text-4xl font-headline font-black text-outline-variant">03</span>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-4">Deployment &amp; Tuning</h3>
+<p class="text-on-surface leading-relaxed font-light">We push to production. This phase includes rigorous prompt engineering, agent training, and system stress-testing.</p>
+</div>
+</div>
+<div class="flex gap-8 items-start">
+<span class="text-4xl font-headline font-black text-outline-variant">04</span>
+<div>
+<h3 class="font-headline text-2xl font-bold mb-4">Active Management</h3>
+<p class="text-on-surface leading-relaxed font-light">AI isn't "set and forget." we provide ongoing maintenance, model monitoring, and continuous optimization as tech evolves.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="px-8 pb-40">
+<div class="max-w-[1440px] mx-auto bg-surface-container-lowest rounded-lg p-20 flex flex-col items-center text-center shadow-sm">
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold mb-12 leading-tight">Ready to Scale <br/> with AI?</h2>
+<button class="px-12 py-6 bg-primary text-on-primary rounded-full font-headline text-xl font-bold hover:scale-105 transition-transform active:scale-95">
+                    Schedule Your Technical Audit
+                </button>
+<p class="mt-8 text-secondary text-sm font-medium tracking-widest uppercase">Limited Availability for Q4</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f3f3f3] dark:bg-[#1b1b1b] w-full py-20 px-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-12 max-w-[1440px] mx-auto">
+<div class="space-y-6">
+<div class="font-['Plus_Jakarta_Sans'] font-bold text-lg tracking-tighter text-black dark:text-white uppercase">MONOLITH AI</div>
+<p class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide leading-relaxed max-w-xs">
+                    Architecting the autonomous future for global enterprises. Built with precision in London.
+                </p>
+</div>
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col gap-4">
+<p class="text-black dark:text-white font-bold text-[0.75rem] uppercase tracking-widest">Navigation</p>
+<div class="flex flex-col gap-2">
+<a class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide hover:underline decoration-1 underline-offset-4 transition-opacity duration-200" href="#">Services</a>
+<a class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide hover:underline decoration-1 underline-offset-4 transition-opacity duration-200" href="#">Case Studies</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<p class="text-black dark:text-white font-bold text-[0.75rem] uppercase tracking-widest">Connect</p>
+<div class="flex flex-col gap-2">
+<a class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide hover:underline decoration-1 underline-offset-4 transition-opacity duration-200" href="#">LinkedIn</a>
+<a class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide hover:underline decoration-1 underline-offset-4 transition-opacity duration-200" href="#">Contact</a>
+</div>
+</div>
+</div>
+<div class="text-[#5f5e5e] dark:text-neutral-500 font-['Inter'] text-[0.75rem] tracking-wide mt-12 md:mt-0">
+                © 2024 MONOLITH AI. PRECISION AUTOMATION.
+            </div>
+</div>
+</footer>
+</body></html>
